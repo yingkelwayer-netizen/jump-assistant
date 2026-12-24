@@ -1,6 +1,8 @@
 # 跳一跳助手 1.3.3
 
-开发者：北京中路综汇科技发展有限公司。购买与反馈：1@danielniu.com。
+这是一款用在微信小程序跳一跳的辅助，可以自动进行游戏，跳出上万分，助力你成为排行榜上的大神。
+
+反馈邮箱：1@danielniu.com。
 
 [下载、二维码与安装说明](https://jump.junxinghuatai.com.cn) · [正式安装包](https://github.com/yingkelwayer-netizen/jump-assistant/releases/tag/v1.3.3)
 
